@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shop | Steal the Beat</title>
-<meta name="description" content="Steal the Beat clothing.">
+<meta name="description" content="Steal the Beat. Afro urban streetwear, handmade in Lagos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/shop.css?v=1">
 <link rel="icon" href="assets/favicon.png">
 </head>
 <body class="asphalt">
@@ -17,25 +18,13 @@
   <a class="wordmark" href="./"><img src="assets/logo-mark.png" alt="Steal the Beat"></a>
   <nav>
     <a href="join.html">Join</a>
-    <a href="https://dfvg3k-th.myshopify.com/" aria-current="page">Shop</a>
+    <a href="shop.html#/" aria-current="page">Shop</a>
+    <a href="shop.html#/cart" class="cart-link">Cart<span class="cart-count" id="cart-count"></span></a>
   </nav>
 </header>
 
-<main>
-<div class="wrap" style="max-width:1100px">
-  <h1>Shop</h1>
-  <p class="lede">Checkout runs through our Shopify store.</p>
-
-  <div class="shop-embed" id="shop">
-    <!--
-      SHOPIFY BUY BUTTON GOES HERE.
-      In Shopify admin: Sales channels > Buy Button > Create > Collection buy button,
-      pick the collection, set colours to black/white, then copy the embed code
-      and paste it in place of the fallback below.
-    -->
-    <p><a class="btn" href="https://dfvg3k-th.myshopify.com/">Go to the store</a></p>
-  </div>
-</div>
+<main class="shop" id="app">
+  <p class="empty">Loading…</p>
 </main>
 
 <footer>
@@ -43,5 +32,7 @@
   <a href="https://instagram.com/stealdbeat">@stealdbeat</a>
 </footer>
 
+<script src="https://js.paystack.co/v2/inline.js"></script>
+<script src="assets/shop.js?v=1"></script>
 </body>
 </html>
