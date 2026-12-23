@@ -30,6 +30,21 @@ When you change `style.css` or `form.js`, bump the `?v=` number where the HTML p
   - The domain was parked in ZoneEdit until 23 Nov 2026 and reactivated then. It costs ZoneEdit credits; if credits run out, DNS can be suspended and the site goes down.
 - **Store:** Shop links point to the Shopify store at **https://dfvg3k-th.myshopify.com/** (since 24 Nov 2026). The old store at stealthebeat.africa was locked out as of Nov 2026. To embed it on `shop.html`, use Shopify's Buy Button sales channel; a full store can't be put in an iframe.
 
+## Store export from Shopify (23 Dec 2026)
+
+Everything needed to rebuild the Shopify store (dfvg3k-th.myshopify.com, theme "Fabric") on this site:
+
+| Path | What it is |
+|---|---|
+| `data/products.json` | All 8 products: name, type, price in NGN, colour/size options, description, photos (local paths, plus the original Shopify URLs) |
+| `data/store.json` | Store name, SEO description, contact details, header/footer menus, homepage layout and copy, collections |
+| `data/shipping.json` | Shipping zones and rates, store locations, stock and payment setup |
+| `data/pages/*.md` | About, Delivery policy, Refund policy, Contact, Contact information, word for word |
+| `assets/products/` | 39 product photos, 1600 px wide |
+| `assets/brand/` | Store logos and collection images |
+
+Privacy policy and Terms of service were Shopify's generated templates and were not copied. No products track stock (made to order).
+
 ## Sign-up form backend
 
 - **Sheet:** "Steal the Beat Members" in June's Google Drive (joonspoon@gmail.com), folder "steal the beat".

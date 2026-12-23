@@ -1,0 +1,46 @@
+{
+  "source": "Shopify admin > Settings > Shipping and delivery, 23 Dec 2026 (one General profile, all products)",
+  "locations": [
+    {
+      "name": "Lagos, NG",
+      "address": "7 Rotimi Street, 100001 Lagos, Lagos, Nigeria"
+    },
+    {
+      "name": "Accra, GH",
+      "address": "Ecowas Road, Accra GD-010-9929, Ghana"
+    }
+  ],
+  "zones": [
+    {
+      "zone": "Nigeria (Lagos)",
+      "ships_from": "Lagos, NG",
+      "rate": "Standard",
+      "price": 5000,
+      "currency": "NGN",
+      "free_over": 120000,
+      "eta": "3-5 business days"
+    },
+    {
+      "zone": "Ghana",
+      "ships_from": "Accra, GH",
+      "rate": "Standard",
+      "price": 50,
+      "currency_shown": "NGN",
+      "free_over": 120000,
+      "eta": "3-5 business days",
+      "note": "Shopify shows ₦50, which looks like it was meant as GHS 50"
+    },
+    {
+      "zone": "International (28 countries incl. UAE, Austria, Australia)",
+      "rate": "International",
+      "price": 500,
+      "currency_shown": "GHS",
+      "eta": "7-14 business days",
+      "note": "Shopify shows ₵500 (Ghana cedis) in a naira store; these countries were not in any market, so not actually on sale"
+    }
+  ],
+  "local_delivery": "on",
+  "pickup_in_store": "on",
+  "stock": "Inventory not tracked on any product (all made to order); all 8 products Active",
+  "payments": "Paystack (plus MTN Mobile Money, AirtelTigo Money, Ozow, Airtel Money, M-Pesa via Paystack)"
+}
