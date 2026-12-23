@@ -1,0 +1,136 @@
+{
+  "source": "Exported from the Shopify store dfvg3k-th.myshopify.com on 23 Dec 2026 (theme: Fabric)",
+  "name": "Steal the Beat",
+  "title": "STEAL THE BEAT │ streetwear",
+  "meta_description": "Steal the Beat is an African streetwear fashion brand focused on reflecting and being inspired by the cities that we live in and contribute to, aiming to build a community and a collective movement to own our own voice, and not wait for an opportunity but having the audacity to seize the moment and steal the beat.",
+  "currency": "NGN",
+  "contact": {
+    "email": "info@stealthebeat.africa",
+    "phone": "+233 545 502 499",
+    "whatsapp": "+90 551 122 2241",
+    "instagram": "@stealdbeat",
+    "address": "Redco flats, Block E, hse no. E6/A4, Madina, GM-008-6593, Ghana"
+  },
+  "navigation": {
+    "header": [
+      [
+        "HOME",
+        "/"
+      ],
+      [
+        "COLLECTION",
+        "/collections/all"
+      ],
+      [
+        "CONTACT US",
+        "/pages/contact"
+      ]
+    ],
+    "footer": [
+      [
+        "About us",
+        "/pages/about-us"
+      ],
+      [
+        "Delivery policy",
+        "/pages/delivery-policy"
+      ],
+      [
+        "Return policy",
+        "/pages/return-policy"
+      ],
+      [
+        "Contact",
+        "/pages/contact"
+      ],
+      [
+        "Privacy policy",
+        "/policies/privacy-policy"
+      ],
+      [
+        "Refund policy",
+        "/policies/refund-policy"
+      ],
+      [
+        "Terms of service",
+        "/policies/terms-of-service"
+      ],
+      [
+        "Shipping policy",
+        "/policies/shipping-policy"
+      ],
+      [
+        "Contact information",
+        "/policies/contact-information"
+      ],
+      [
+        "Instagram",
+        "https://www.instagram.com/stealdbeat"
+      ]
+    ]
+  },
+  "homepage": [
+    {
+      "section": "hero",
+      "image": "MG_5325.jpg",
+      "overlay": "Logo_white_on_black.png",
+      "buttons": [
+        [
+          "shop now",
+          "/collections/all"
+        ]
+      ]
+    },
+    {
+      "section": "product list",
+      "title": "2026 COLLECTION",
+      "collection": "2026-collection"
+    },
+    {
+      "section": "media with text",
+      "background": "#B70C0C",
+      "eyebrow": "OUR CLASSICS",
+      "heading": "Trends fade.\nGood design doesn't.",
+      "body": "Our pieces are made with styles and tones that stand the test of time — practical, enduring, and ready for wherever life takes you, near or far.",
+      "image": "Screenshot_2026-06-13_at_19.50.19.png",
+      "button": [
+        "Shop the collection",
+        "/collections/all"
+      ]
+    }
+  ],
+  "footer_newsletter": "Sign up for our newsletter and steal the beat early :)",
+  "collections": [
+    {
+      "title": "2026 COLLECTION",
+      "handle": "2026-collection",
+      "products": [
+        "nim-set-1",
+        "beat-track",
+        "nim-shirt",
+        "do-not-wear",
+        "world-cup-26-limited-edition",
+        "nim-set",
+        "front-and-back",
+        "beat-tee"
+      ]
+    },
+    {
+      "title": "BEAT TEE",
+      "handle": "frontpage",
+      "products": [],
+      "image": "https://cdn.shopify.com/s/files/1/0601/0667/0129/collections/MG_5202.jpg?v=1782479217"
+    },
+    {
+      "title": "FRONT AND BACK",
+      "handle": "front-and-back",
+      "products": [],
+      "image": "https://cdn.shopify.com/s/files/1/0601/0667/0129/collections/Copyof_MG_5391_360b872f-e28f-45e0-a14a-f85602c381ed.jpg?v=1782479014",
+      "description": "FRONT AND BACK was inspired by my people and how we project to the word clean from the (front), however (back) home seem to be chaos and disarrangement"
+    }
+  ],
+  "brand_images": [
+    "Logo_white_on_black.png",
+    "STB_logo_background.png"
+  ]
+}
