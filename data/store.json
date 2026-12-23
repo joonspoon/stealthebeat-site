@@ -72,8 +72,8 @@
   "homepage": [
     {
       "section": "hero",
-      "image": "MG_5325.jpg",
-      "overlay": "Logo_white_on_black.png",
+      "image": "assets/products/MG_5325.jpg",
+      "overlay": "assets/brand/Logo_white_on_black.png",
       "buttons": [
         [
           "shop now",
@@ -92,7 +92,7 @@
       "eyebrow": "OUR CLASSICS",
       "heading": "Trends fade.\nGood design doesn't.",
       "body": "Our pieces are made with styles and tones that stand the test of time — practical, enduring, and ready for wherever life takes you, near or far.",
-      "image": "Screenshot_2026-06-13_at_19.50.19.png",
+      "image": "assets/products/Screenshot_2026-06-13_at_19.50.19.png",
       "button": [
         "Shop the collection",
         "/collections/all"
@@ -119,18 +119,18 @@
       "title": "BEAT TEE",
       "handle": "frontpage",
       "products": [],
-      "image": "https://cdn.shopify.com/s/files/1/0601/0667/0129/collections/MG_5202.jpg?v=1782479217"
+      "image": "assets/brand/collection-MG_5202.jpg"
     },
     {
       "title": "FRONT AND BACK",
       "handle": "front-and-back",
       "products": [],
-      "image": "https://cdn.shopify.com/s/files/1/0601/0667/0129/collections/Copyof_MG_5391_360b872f-e28f-45e0-a14a-f85602c381ed.jpg?v=1782479014",
+      "image": "assets/brand/collection-Copyof_MG_5391_360b872f-e28f-45e0-a14a-f85602c381ed.jpg",
       "description": "FRONT AND BACK was inspired by my people and how we project to the word clean from the (front), however (back) home seem to be chaos and disarrangement"
     }
   ],
   "brand_images": [
-    "Logo_white_on_black.png",
-    "STB_logo_background.png"
+    "assets/brand/Logo_white_on_black.png",
+    "assets/brand/STB_logo_background.png"
   ]
 }
